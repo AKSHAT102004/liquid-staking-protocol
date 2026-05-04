@@ -57,7 +57,7 @@ forge script src/script/DeployLiquidStaking.s.sol \
   --broadcast \
   --verify \
   --etherscan-api-key $ETHERSCAN_API_KEY
-  
+
 ```
 
 ### Frontend
@@ -109,4 +109,6 @@ LST Token: 0x...
 
 ## Author
 
-Akshat Sharma
+Group 12
+Akshat Sharma(23UCS526)
+Divyansh Garg(23UCS573)
